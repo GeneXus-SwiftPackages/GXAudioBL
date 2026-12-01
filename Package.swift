@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXAudioBLWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreBL.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXAudioBLWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXAudioBL",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXAudioBL-5.0.0.xcframework.zip",
-			checksum: "04e63cf165137852027d4fae58e36f89e0657b7f9a7bc5be9ec31aaa94460c99"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXAudioBL-5.0.4.xcframework.zip",
+			checksum: "5395510ccd5c2fd6a0a7edf808f6856528cfedf0dd6b805aff3b8f86dfe35403"
 		)
 	]
 )
